@@ -10,51 +10,46 @@ Simple, Overtime as you use your Iron or future added Tools they will slowly dec
 # How to Use
 
 ## First we'll start with the Refining station.
+## This is the Refining Station. You'll put your Refiner, Oil, and Worn down tool in here to repair/refine it.
 
 <img width="684" height="650" alt="Screenshot_20260114_190221" src="https://github.com/user-attachments/assets/82fb0a46-00c2-4733-893f-8399318a7566" />
 
-## This is the Refining Station. You'll put your Refiner, Oil, and Worn down tool in here to repair/refine it.
+## Refiner Goes here
 
 <img width="684" height="650" alt="Screenshot_20260114_190307" src="https://github.com/user-attachments/assets/abac7d7a-e70e-4331-bdbb-01329a458491" />
 
-## Your Refiner goes here
+## Next your Oil
 
 <img width="683" height="640" alt="Screenshot_20260114_190409" src="https://github.com/user-attachments/assets/5059056f-e226-4f18-b4a0-78bae6262eee" />
 
-## Next your Oil
+## Next your Tool that's worn down
 
 <img width="683" height="640" alt="Screenshot_20260114_190440" src="https://github.com/user-attachments/assets/8c232f63-e7b4-4244-802d-84505549b6a6" />
 
-## Next your Tool that's worn down
+## And BOOM, You have your tool and wait what's that on the left? OH Durability i forgot to mention that hahaha, Everytime you use your Refiner it will lose durability and it only has 10 Durability so use it wisely. You can obviously craft a new one but feathers are annoying sometimes to get. Be aware every 100 damage you do on your tool/weapon will wear it down.
 
 <img width="683" height="640" alt="Screenshot_20260114_190527" src="https://github.com/user-attachments/assets/a65a6fd4-bcd2-411f-8191-3923a1552cda" />
 
-## And BOOM, You have your tool and wait what's that on the left? OH Durability i forgot to mention that hahaha, Everytime you use your Refiner it will lose durability and it only has 10 Durability so use it wisely. You can obviously craft a new one but feathers are annoying sometimes to get. Be aware every 100 damage you do on your tool/weapon will wear it down.
+
+#  How to Obtain Oil?
+
+Oil can be obtained in many different ways including: Brewing, Terrain Pickup.
+
+## Brewing Demonstration
+<img width="683" height="350" alt="BREWING" src="https://github.com/user-attachments/assets/6019485c-e05a-4801-86e2-6dad89350d92" />
 
 
+## Oil can also be found around the map demonstrated here
 
+<img width="1314" height="847" alt="Screenshot_20260114_192544" src="https://github.com/user-attachments/assets/f56ccaea-56aa-476c-8060-4a20666f1882" />
 
+## You can pick this up using a bucket
 
+<img width="575" height="111" alt="Screenshot_20260114_192633" src="https://github.com/user-attachments/assets/9efd8b30-b219-4ba5-8f0b-d1caa7636ed0" />
 
+## Which then can be turned into Oil Bottles via a crafting table
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<img width="517" height="489" alt="Screenshot_20260114_192739" src="https://github.com/user-attachments/assets/5f339992-cc67-470b-bb6c-ec03da1466be" />
 
 
 
